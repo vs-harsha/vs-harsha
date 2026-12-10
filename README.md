@@ -7,6 +7,11 @@ Building responsive web interfaces with **React**, **Next.js**, & **TypeScript**
 
 ## Projects
 
+### 💼 [Harsha-Portfolio](https://github.com/vs-harsha/Harsha-Portfolio)
+Warm Editorial Swiss developer portfolio featuring a Light/Dark mode toggle, interactive 4×4 tech stack matrix, scroll-snap project carousel with custom SVG wireframes, horizontal academic timeline, and integrated contact & resume preview modals.
+- **Tech:** React, Vite, Tailwind CSS, Netlify
+- **Links:** [GitHub Repo](https://github.com/vs-harsha/Harsha-Portfolio) · [Live Portfolio](https://vs-harsha.netlify.app)
+
 ### 🚌 [YatraPool](https://github.com/vs-harsha/Yatrapool)
 Travel-demand aggregation platform (*"Travel Smarter Together. Pay Less."*) connecting intercity bus passengers on shared routes & dates (starting with Ongole → Hyderabad, Chittoor → Hyderabad, and Tirupati → Hyderabad) so verified operators can submit competitive group pricing offers. Features Passenger, Bus Operator, and Admin dashboards, Mobile OTP auth, automatic PostgreSQL demand aggregation, and FCM push notifications.
 - **Tech:** Next.js, TypeScript, Tailwind CSS, Flutter, Supabase (PostgreSQL, RLS, Edge Functions), FCM
@@ -45,5 +50,6 @@ Responsive community heritage portal showcasing local temples, landmarks, and vi
 - **Databases & Tools:** PostgreSQL, Supabase, MySQL, Docker, Git, GitHub, Netlify, Vercel
 
 ## Connect
+- **Portfolio:** [vs-harsha.netlify.app](https://vs-harsha.netlify.app)
 - **LinkedIn:** [linkedin.com/in/vs-harsha](https://www.linkedin.com/in/vs-harsha/)
 - **Email:** sriharsha.nallapareddy@gmail.com
