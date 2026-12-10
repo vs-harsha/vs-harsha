@@ -7,6 +7,11 @@ Building responsive web interfaces with **React** & **TypeScript**, backend serv
 
 ## Projects
 
+### 🛒 [AudioPhile Cart](https://github.com/vs-harsha/AudioPhileCart)
+Responsive audiophile e-commerce storefront featuring curated IEMs, DACs & DAPs, AMPs, and accessories with a dark studio theme, live search & price filtering, persistent cart with quantity/save-for-later controls, multi-step delivery & payment checkout, and user authentication.
+- **Tech:** HTML5, CSS3, JavaScript (ES6+), LocalStorage
+- **Links:** [GitHub Repo](https://github.com/vs-harsha/AudioPhileCart)
+
 ### 🎬 [MovieRanger Media Platform](https://github.com/vs-harsha/MovieRanger)
 Full-stack movie discovery catalog featuring multi-format filtering, Express REST endpoints, MySQL persistence, and containerized Docker Compose deployment.
 - **Tech:** Java, React, Vite, Tailwind CSS, Node.js, Express, MySQL, Docker
