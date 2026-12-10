@@ -10,7 +10,6 @@ Building responsive web interfaces with **React**, **Next.js**, & **TypeScript**
 ### 🚌 [YatraPool](https://github.com/vs-harsha/Yatrapool)
 Travel-demand aggregation platform (*"Travel Smarter Together. Pay Less."*) connecting intercity bus passengers on shared routes & dates (starting with Ongole → Hyderabad, Chittoor → Hyderabad, and Tirupati → Hyderabad) so verified operators can submit competitive group pricing offers. Features Passenger, Bus Operator, and Admin dashboards, Mobile OTP auth, automatic PostgreSQL demand aggregation, and FCM push notifications.
 - **Tech:** Next.js, TypeScript, Tailwind CSS, Flutter, Supabase (PostgreSQL, RLS, Edge Functions), FCM
-- **Contributors:** [@vs-harsha](https://github.com/vs-harsha), [@ROHITHKATARI](https://github.com/ROHITHKATARI), [@ArvindReddy-t](https://github.com/ArvindReddy-t)
 - **Links:** [GitHub Repo](https://github.com/vs-harsha/Yatrapool)
 
 ### 🛒 [AudioPhile Cart](https://github.com/vs-harsha/AudioPhileCart)
