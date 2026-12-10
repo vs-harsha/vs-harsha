@@ -9,7 +9,7 @@ Building responsive web interfaces with **React** & **TypeScript**, backend serv
 
 ### 🎬 [MovieRanger Media Platform](https://github.com/vs-harsha/MovieRanger)
 Full-stack movie discovery catalog featuring multi-format filtering, Express REST endpoints, MySQL persistence, and containerized Docker Compose deployment.
-- **Tech:** React, Vite, Tailwind CSS, Node.js, Express, MySQL, Docker
+- **Tech:** Java, React, Vite, Tailwind CSS, Node.js, Express, MySQL, Docker
 - **Links:** [GitHub Repo](https://github.com/vs-harsha/MovieRanger) · [Live Demo](https://movieranger.netlify.app)
 
 ### 🎵 [Audio CUE & M3U Maker](https://github.com/vs-harsha/AudioCueMaker)
