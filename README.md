@@ -17,15 +17,15 @@ Travel-demand aggregation platform (*"Travel Smarter Together. Pay Less."*) conn
 - **Tech:** Next.js, TypeScript, Tailwind CSS, Flutter, Supabase (PostgreSQL, RLS, Edge Functions), FCM
 - **Links:** [GitHub Repo](https://github.com/vs-harsha/Yatrapool)
 
-### 🛒 [AudioPhile Cart](https://github.com/vs-harsha/AudioPhileCart)
-Responsive audiophile e-commerce storefront featuring curated IEMs, DACs & DAPs, AMPs, and accessories with a dark studio theme, live search & price filtering, persistent cart with quantity/save-for-later controls, multi-step delivery & payment checkout, and user authentication.
-- **Tech:** HTML5, CSS3, JavaScript (ES6+), LocalStorage
-- **Links:** [GitHub Repo](https://github.com/vs-harsha/AudioPhileCart)
-
 ### 🎬 [MovieRanger Media Platform](https://github.com/vs-harsha/MovieRanger)
 Full-stack movie discovery catalog featuring multi-format filtering, Express REST endpoints, MySQL persistence, and containerized Docker Compose deployment.
 - **Tech:** Java, React, Vite, Tailwind CSS, Node.js, Express, MySQL, Docker
 - **Links:** [GitHub Repo](https://github.com/vs-harsha/MovieRanger) · [Live Demo](https://movieranger.netlify.app)
+
+### 🏛️ [Madanur Village Digital Portal](https://github.com/vs-harsha/madanur-village)
+Responsive community heritage portal showcasing local temples, landmarks, and village updates with modular React views.
+- **Tech:** React, JavaScript, Tailwind CSS, Netlify
+- **Links:** [GitHub Repo](https://github.com/vs-harsha/madanur-village) · [Live Demo](https://madanurvilllage.netlify.app/)
 
 ### 🎵 [Audio CUE & M3U Maker](https://github.com/vs-harsha/AudioCueMaker)
 Windows PySide6 desktop utility for audiophile CD rips that scans WAV/FLAC folders, parses EAC logs, performs collision-safe two-phase track renaming with rollback undo, and generates validated VLC-compatible CUE/M3U playlists.
@@ -37,10 +37,10 @@ Lossless high-fidelity music streaming web app built with SvelteKit 2, TypeScrip
 - **Tech:** SvelteKit, TypeScript, Tailwind CSS, Netlify
 - **Links:** [GitHub Repo](https://github.com/vs-harsha/VelvetTone-Audio-Engine) · [Live Demo](https://velvet-tone-audio-engine.netlify.app/)
 
-### 🏛️ [Madanur Village Digital Portal](https://github.com/vs-harsha/madanur-village)
-Responsive community heritage portal showcasing local temples, landmarks, and village updates with modular React views.
-- **Tech:** React, JavaScript, Tailwind CSS, Netlify
-- **Links:** [GitHub Repo](https://github.com/vs-harsha/madanur-village) · [Live Demo](https://madanurvilllage.netlify.app/)
+### 🛒 [AudioPhile Cart](https://github.com/vs-harsha/AudioPhileCart)
+Responsive audiophile e-commerce storefront featuring curated IEMs, DACs & DAPs, AMPs, and accessories with a dark studio theme, live search & price filtering, persistent cart with quantity/save-for-later controls, multi-step delivery & payment checkout, and user authentication.
+- **Tech:** HTML5, CSS3, JavaScript (ES6+), LocalStorage
+- **Links:** [GitHub Repo](https://github.com/vs-harsha/AudioPhileCart)
 
 ---
 
