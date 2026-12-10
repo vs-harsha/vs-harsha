@@ -1,11 +1,17 @@
 # Hi, I'm Harsha Reddy 👋
 
 **Full-Stack Software Developer** · B.Tech CSE (2024) · Andhra Pradesh, India  
-Building responsive web interfaces with **React** & **TypeScript**, backend services with **Java**, **Node.js**, & **SQL**, and desktop utilities with **Python**.
+Building responsive web interfaces with **React**, **Next.js**, & **TypeScript**, backend services with **Java**, **Node.js**, & **SQL / Supabase**, and cross-platform apps with **Flutter** & **Python**.
 
 ---
 
 ## Projects
+
+### 🚌 [YatraPool](https://github.com/vs-harsha/Yatrapool)
+Travel-demand aggregation platform (*"Travel Smarter Together. Pay Less."*) connecting intercity bus passengers on shared routes & dates (starting with Ongole → Hyderabad, Chittoor → Hyderabad, and Tirupati → Hyderabad) so verified operators can submit competitive group pricing offers. Features Passenger, Bus Operator, and Admin dashboards, Mobile OTP auth, automatic PostgreSQL demand aggregation, and FCM push notifications.
+- **Tech:** Next.js, TypeScript, Tailwind CSS, Flutter, Supabase (PostgreSQL, RLS, Edge Functions), FCM
+- **Contributors:** [@vs-harsha](https://github.com/vs-harsha), [@ROHITHKATARI](https://github.com/ROHITHKATARI), [@ArvindReddy-t](https://github.com/ArvindReddy-t)
+- **Links:** [GitHub Repo](https://github.com/vs-harsha/Yatrapool)
 
 ### 🛒 [AudioPhile Cart](https://github.com/vs-harsha/AudioPhileCart)
 Responsive audiophile e-commerce storefront featuring curated IEMs, DACs & DAPs, AMPs, and accessories with a dark studio theme, live search & price filtering, persistent cart with quantity/save-for-later controls, multi-step delivery & payment checkout, and user authentication.
@@ -35,9 +41,9 @@ Responsive community heritage portal showcasing local temples, landmarks, and vi
 ---
 
 ## Tech Stack
-- **Languages:** Java, JavaScript (ES6+), TypeScript, Python, SQL, HTML5, CSS3
-- **Frameworks & UI:** React, SvelteKit, Tailwind CSS, Express, Spring Boot, PySide6
-- **Databases & Tools:** MySQL, Docker, Git, GitHub, Netlify
+- **Languages:** Java, JavaScript (ES6+), TypeScript, Python, Dart, SQL, HTML5, CSS3
+- **Frameworks & UI:** React, Next.js, SvelteKit, Flutter, Tailwind CSS, Express, Spring Boot, PySide6
+- **Databases & Tools:** PostgreSQL, Supabase, MySQL, Docker, Git, GitHub, Netlify, Vercel
 
 ## Connect
 - **LinkedIn:** [linkedin.com/in/vs-harsha](https://www.linkedin.com/in/vs-harsha/)
